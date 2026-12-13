@@ -1,0 +1,22 @@
+include README.md
+include pyproject.toml
+recursive-include docs *.md
+recursive-include tests *.py
+recursive-include config *.json
+recursive-include asat_data *.json
+global-exclude __pycache__ *.py[cod]
+prune backups
+prune logs
+prune reports
+prune exports
+prune build
+prune dist
+prune .venv
+
+include asat_data/aldron_logo.png
+
+include asat_data/asat.ico
+
+include asat_data/asat_icon.png
+
+recursive-include asat_data *.png *.json

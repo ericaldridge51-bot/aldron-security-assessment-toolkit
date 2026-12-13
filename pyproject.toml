@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aldron-security-assessment-toolkit"
+version = "1.0.0rc1"
+description = "Synthetic security assessment and audit reporting toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-Proprietary"
+authors = [
+  {name = "Eric Aldridge Jr.", email = "ealdridgejr@aldrontechnologies.com"}
+]
+dependencies = [
+  "typer>=0.12",
+  "rich>=13",
+  "reportlab>=4"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+  "build>=1"
+]
+
+[project.scripts]
+asat-desktop = "asat_desktop:main"
+asat = "asat:app"
+
+[tool.setuptools]
+packages = ["asat_data"]
+py-modules = ["asat", "assessment_engine", "audit_exporter", "audit_logger", "audit_pdf_report", "config_loader", "generate_report", "input_validator", "pdf_report", "scope_authorization", "severity_summary", "windows_local_assessment", "windows_security_evaluator", "windows_security_pdf", "asat_diagnostics", "asat_desktop",
+    "asat_updates_1_2",
+    "asat_dashboard_repair",
+    "asat_desktop_fixes",
+    "asat_phase2",
+    "asat_phase3",
+    "asat_phase4",
+    "asat_phase5",
+]
+
+[tool.setuptools.data-files]
+"share/asat/config" = ["config/asat.json"]
+
+
+[tool.setuptools.package-data]
+asat_data = ["asat.json"]

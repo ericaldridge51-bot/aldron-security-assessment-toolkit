@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+*.whl
+*.egg
+*.spec
+
+# ASAT generated data
+reports/
+exports/
+logs/
+backups/
+settings/
+*.log
+*.bak
+*.backup
+*.tmp
+build-validation.json
+asat-integrity.json
+
+# Local assessment artifacts
+ASAT-WINDOWS-LOCAL-*
+ASAT-DIAGNOSTICS-*
+ASAT-DESKTOP-*
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*credentials*.json
+*secrets*.json
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ASAT private assessment data
+/reports/
+/logs/
+/backups/
+/exports/
+*.pdf
+*.sqlite
+*.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Development backups
+*.backup
+*.backup-*
+*.bak
+*.bak-*
+*.py.backup*
+*.py.bak*
+*.toml.backup*
+*.toml.bak*
+
+# Temporary development files
+*.orig
+*.rej
+*~

@@ -1,0 +1,20 @@
+[
+  {
+    "ip": "192.0.2.10",
+    "port": 23,
+    "service": "Telnet",
+    "risk": "HIGH"
+  },
+  {
+    "ip": "192.0.2.20",
+    "port": 22,
+    "service": "SSH",
+    "risk": "INFO"
+  },
+  {
+    "ip": "192.0.2.30",
+    "port": 80,
+    "service": "HTTP",
+    "risk": "MEDIUM"
+  }
+]

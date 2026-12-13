@@ -1,0 +1,18 @@
+{
+  "application": "Aldron Security Assessment Toolkit",
+  "version": "1.0.0rc1",
+  "assessment_mode": "synthetic",
+  "organization": "Aldron Technologies",
+  "report_formats": [
+    "json",
+    "pdf"
+  ],
+  "severity_levels": [
+    "CRITICAL",
+    "HIGH",
+    "MEDIUM",
+    "LOW",
+    "INFO"
+  ],
+  "network_scanning_enabled": false
+}
