@@ -46,3 +46,6 @@ py-modules = ["asat", "assessment_engine", "audit_exporter", "audit_logger", "au
 
 [tool.setuptools.package-data]
 asat_data = ["asat.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

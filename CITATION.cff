@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software if you reference it in research."
+title: "Aldron Security Assessment Toolkit (ASAT)"
+type: software
+authors:
+  - given-names: Eric
+    family-names: Aldridge
+    name-suffix: Jr.
+    affiliation: Aldron Technologies
+version: "1.0.0rc1"
+keywords:
+  - cybersecurity
+  - security assessment
+  - risk management
+  - audit logging
+  - vulnerability assessment
+  - security governance
+  - Python
